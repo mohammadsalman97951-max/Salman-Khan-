@@ -1,0 +1,6 @@
+{
+  "name": "YESMIN AI",
+  "description": "Futuristic personal AI companion and Android assistant with Hindi/Hinglish voice conversation, Gemini AI brain, Accessibility phone control, YouTube & app launcher, memory, and Coding Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

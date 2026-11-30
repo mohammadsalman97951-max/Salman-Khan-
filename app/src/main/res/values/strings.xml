@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">YESMIN AI</string>
+    <string name="accessibility_service_label">YESMIN AI Screen Control</string>
+    <string name="accessibility_service_description">Allows YESMIN AI to tap, scroll, navigate Back/Home/Recents, type text, and read visible labels ONLY when you ask her to control your phone. Sensitive password, OTP, and banking fields are strictly skipped.</string>
+    <string name="wake_word_notification_channel">YESMIN AI Wake Word</string>
+    <string name="wake_word_notification_title">YESMIN AI Listening</string>
+    <string name="wake_word_notification_text">Wake word &quot;Hey Yesmin&quot; is active. Tap to open YESMIN AI.</string>
+    <string name="status_ready">READY</string>
+    <string name="status_listening">LISTENING</string>
+    <string name="status_thinking">THINKING</string>
+    <string name="status_speaking">SPEAKING</string>
+    <string name="status_executing">EXECUTING</string>
+</resources>
